@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kandove Radio</string>
+    <string name="stop_shortcut_label">Stop Radio</string>
+    <string name="default_station_name">Radio</string>
+
+    <string name="status_stopped">■ Stopped</string>
+    <string name="status_playing">▶ Playing: %1$s</string>
+    <string name="status_connecting">⏳ Connecting: %1$s…</string>
+    <string name="status_reconnecting">↻ Reconnecting: %1$s…</string>
+
+    <string name="notif_channel_name">Radio playback</string>
+    <string name="notif_channel_desc">Shows the active radio station and a stop button</string>
+    <string name="notif_connecting">Connecting…</string>
+    <string name="notif_reconnecting">Reconnecting…</string>
+    <string name="notif_playing">Playing now</string>
+    <string name="notif_paused">Paused</string>
+    <string name="notif_stopped">Stopped</string>
+
+    <string name="btn_stop_radio">■ STOP RADIO</string>
+    <string name="btn_add_station">+ Add station</string>
+    <string name="btn_pin_stop">📌 Pin “Stop Radio” shortcut</string>
+    <string name="btn_battery_opt">⚡ Allow background playback (unrestricted battery)</string>
+    <string name="section_my_stations">My radio stations</string>
+    <string name="empty_stations_hint">No stations yet.\n\nTap “+ Add station”, enter a name (e.g. “Play Radio NV”) and stream URL, then tap “📌 Shortcut” to pin a one-tap button to your home screen.</string>
+
+    <string name="btn_play">▶ Play</string>
+    <string name="btn_pin">📌 Shortcut</string>
+
+    <string name="dialog_new_station">New station</string>
+    <string name="dialog_edit_station">Edit station</string>
+    <string name="label_station_name">Name (used as shortcut label):</string>
+    <string name="hint_station_name">e.g. Play Radio NV</string>
+    <string name="label_station_url">Stream URL (http:// or https://):</string>
+    <string name="hint_station_url">https://...</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="error_empty_name">Please enter a station name</string>
+    <string name="error_invalid_url">URL must start with http:// or https://</string>
+
+    <string name="dialog_delete_title">Delete station?</string>
+    <string name="dialog_delete_message">Remove “%1$s” from the list?</string>
+    <string name="btn_delete">Delete</string>
+
+    <string name="toast_radio_stopped">■ Radio stopped</string>
+    <string name="toast_station_not_found">Station not found</string>
+    <string name="toast_pin_unsupported">Your launcher does not support pinned shortcuts</string>
+    <string name="toast_pin_sent">Shortcut request for “%1$s” sent to launcher</string>
+</resources>

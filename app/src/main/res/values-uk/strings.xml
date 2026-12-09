@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Кандове Радіо</string>
+    <string name="stop_shortcut_label">Вимкнути радіо</string>
+    <string name="default_station_name">Радіо</string>
+
+    <string name="status_stopped">■ Вимкнено</string>
+    <string name="status_playing">▶ Зараз грає: %1$s</string>
+    <string name="status_connecting">⏳ Підключення: %1$s…</string>
+    <string name="status_reconnecting">↻ Перепідключення: %1$s…</string>
+
+    <string name="notif_channel_name">Відтворення радіо</string>
+    <string name="notif_channel_desc">Показує активну радіостанцію та кнопку вимкнення</string>
+    <string name="notif_connecting">Підключення…</string>
+    <string name="notif_reconnecting">Перепідключення…</string>
+    <string name="notif_playing">Грає зараз</string>
+    <string name="notif_paused">Пауза</string>
+    <string name="notif_stopped">Вимкнено</string>
+
+    <string name="btn_stop_radio">■ ВИМКНУТИ РАДІО</string>
+    <string name="btn_add_station">+ Додати станцію</string>
+    <string name="btn_pin_stop">📌 Ярлик «Вимкнути радіо» на екран</string>
+    <string name="btn_battery_opt">⚡ Дозволити роботу у фоні (без обмежень батареї)</string>
+    <string name="section_my_stations">Мої радіостанції</string>
+    <string name="empty_stations_hint">Список порожній.\n\nНатисніть «+ Додати станцію», введіть назву (наприклад, «Включити Радіо НВ») та посилання на потік, а потім натисніть «📌 Ярлик», щоб винести кнопку на головний екран.</string>
+
+    <string name="btn_play">▶ Грати</string>
+    <string name="btn_pin">📌 Ярлик</string>
+
+    <string name="dialog_new_station">Нова станція</string>
+    <string name="dialog_edit_station">Редагувати станцію</string>
+    <string name="label_station_name">Назва (так підпишеться ярлик):</string>
+    <string name="hint_station_name">Наприклад: Включити Радіо НВ</string>
+    <string name="label_station_url">Посилання на потік (URL):</string>
+    <string name="hint_station_url">https://...</string>
+    <string name="btn_save">Зберегти</string>
+    <string name="btn_cancel">Скасувати</string>
+    <string name="error_empty_name">Введіть назву станції</string>
+    <string name="error_invalid_url">Посилання має починатися з http:// або https://</string>
+
+    <string name="dialog_delete_title">Видалити станцію?</string>
+    <string name="dialog_delete_message">Видалити «%1$s» зі списку?</string>
+    <string name="btn_delete">Видалити</string>
+
+    <string name="toast_radio_stopped">■ Радіо вимкнено</string>
+    <string name="toast_station_not_found">Станцію не знайдено</string>
+    <string name="toast_pin_unsupported">Ваш лаунчер не підтримує додавання ярликів</string>
+    <string name="toast_pin_sent">Запит на ярлик «%1$s» надіслано до лаунчера</string>
+</resources>
